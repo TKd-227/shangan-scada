@@ -1,0 +1,12 @@
+# .NET 构建产物
+bin/
+obj/
+
+# VS 本机文件
+.vs/
+*.user
+*.suo
+
+# 本机数据库/日志
+*.log
+*.db
